@@ -1,17 +1,36 @@
-# 🛡️ Web Dizin ve Gizli Sayfa Tarayıcı (Python)
+# 🛡️ Python Siber Güvenlik Araç Seti
 
-Bu araç, hedef web sitelerindeki gizli dizinleri, yönetim panellerini ve hassas dosyaları (`robots.txt`, `/admin`, `/ftp` vb.) otomatik olarak tespit etmek amacıyla Python ile geliştirilmiştir.
+Bu depo, siber güvenlik temellerini öğrenmek ve pratik yapmak amacıyla Python ile geliştirilmiş 6 farklı güvenlik ve analiz aracını içerir.
 
-## 🚀 Özellikler
-- **Hızlı Dizin Taraması:** Belirlenen kelime listesini (Wordlist) hedef URL'nin sonuna ekleyerek saniyeler içinde kontrol eder.
-- **HTTP Durum Kontrolü:** Sunucudan dönen yanıt kodlarını (`200 OK`) analiz ederek aktif sayfaları raporlar.
-- **Sıfır Bağımlılık:** Ekstra kütüphane kurulumu gerektirmeden Python'ın yerleşik `urllib` modülü ile çalışır.
+## 🧰 Depodaki Araçlar
 
-## 💻 Kullanım
-1. `dizin_tarayici.py` dosyasındaki `hedef_site` değişkenine izinli test adresini yazın.
-2. Kodu çalıştırın:
+1. **Web Dizin Tarayıcı (`dizin_tarayici.py`)**
+   - Hedef web sitelerindeki gizli dizinleri, yönetim panellerini ve hassas dosyaları (`robots.txt`, `/admin`, `/ftp` vb.) HTTP durum kodlarını analiz ederek tespit eder.
+2. **Temel Güvenlik Duvarı (`guvenlik_duvari.py`)**
+   - Belirlenen IP adreslerini veya şüpheli ağ trafiği kurallarını filtreleyerek temel güvenlik duvarı mantığını simüle eder.
+3. **PIN Kırıcı Simülatörü (`pin_kirici.py`)**
+   - Kaba kuvvet (Brute-Force) saldırı mantığını kullanarak zayıf sayısal PIN kodlarının ne kadar hızlı tahmin edilebileceğini test eder.
+4. **Saldırı Tespit Sistemi (`saldiri_tespit.py`)**
+   - Ağ hareketlerini veya sistem kayıtlarını (log) izleyerek olağandışı ve şüpheli erişim girişimlerini raporlar.
+5. **Şifre Gücü Analiz Aracı (`sifre_analiz.py`)**
+   - Girilen parolaların uzunluğunu, karakter çeşitliliğini ve karmaşıklığını ölçerek güvenlik seviyesini değerlendirir.
+6. **Şifreleme ve Şifre Çözücü (`sifre_cozucu.py`)**
+   - Metinleri belirli algoritmalarla şifreler ve şifrelenmiş metinleri tekrar okunabilir hale dönüştürür.
+
+## 💻 Kurulum ve Kullanım
+
+1. Bilgisayarınıza projeyi indirin ve klasöre girin:
+   ```bash
+   git clone https://github.com
+   cd siber-araclarim
+   ```
+
+2. Çalıştırmak istediğiniz aracın adını yazarak başlatın:
    ```bash
    python dizin_tarayici.py
    ```
+   *(Diğer araçlar için dosya adını değiştirmeniz yeterlidir; örneğin `python sifre_analiz.py`)*
 
-> ⚠️ **Yasal Uyarı:** Bu araç yalnızca eğitim ve yazılı izni alınmış yasal sızma testi (Bug Bounty / Pentest) çalışmaları için geliştirilmiştir.
+## ⚠️ Yasal Uyarı
+Bu araçlar yalnızca eğitim, kişisel gelişim ve yazılı izni alınmış sistemlerde yasal güvenlik testleri yapmak amacıyla geliştirilmiştir. İzinsiz sistemlerde kullanılması kesinlikle yasaktır.
+
